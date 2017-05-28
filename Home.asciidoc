@@ -5,4 +5,7 @@ This page is a proof of concept to embed HTML in asciidoc.
 ++++
 <h1>Hello world in HTML</h1>
 <h5>Hello world in h5 of html </h5>
+<script type="application/javascript">
+document.write(5+3);
+</script>
 ++++
