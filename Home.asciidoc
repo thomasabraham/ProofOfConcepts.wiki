@@ -1,0 +1,8 @@
+Welcome to the ProofOfConcepts wiki!
+
+This page is a proof of concept to embed HTML in asciidoc.
+
+++++
+<h1>Hello world in HTML</h1>
+<h5>Hello world in h5 of html </h5>
+++++
